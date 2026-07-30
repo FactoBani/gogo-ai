@@ -186,7 +186,7 @@ function StreamingContent({ content }: { content: string }) {
     if (displayedLength === 0 && content.length > 0) {
       setDisplayedLength(Math.min(20, content.length))
     }
-  }, [content, displayedLength])
+  }, [content])
 
   const visibleContent = content.slice(0, displayedLength)
 

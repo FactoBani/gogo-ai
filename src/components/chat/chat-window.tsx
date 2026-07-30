@@ -272,7 +272,7 @@ export function ChatWindow({ onClose, onMinimize, embedded }: ChatWindowProps) {
                 How can I help you today?
               </h2>
               <p className="text-sm text-white/40 leading-relaxed">
-                I&apos;m your AI assistant powered by{" "}
+                I'm your AI assistant powered by{" "}
                 <span className="text-accent">advanced language models</span>. Ask me anything —
                 from writing code to analyzing data.
               </p>
@@ -361,7 +361,7 @@ export function ChatWindow({ onClose, onMinimize, embedded }: ChatWindowProps) {
                   "transition-all duration-200"
                 )}
               >
-                <Image alt="" className="w-3.5 h-3.5" />
+                <Image className="w-3.5 h-3.5" />
               </button>
             </div>
           </div>

@@ -178,7 +178,6 @@ export function FileUpload({ onFilesChange, maxFiles = 5 }: FileUploadProps) {
               >
                 {file.preview ? (
                   <div className="w-8 h-8 rounded-lg overflow-hidden border border-white/[0.06] flex-shrink-0">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={file.preview}
                       alt={file.name}
